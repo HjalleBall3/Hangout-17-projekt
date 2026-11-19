@@ -1,1 +1,118 @@
-/* Här skrivs all din CSS */
+/* Här skrivs all din CSS 
+#2C9984
+#EFB045
+#E44258
+*/
+
+
+:root{
+    --backgroundcolor: antiquewhite;
+    --maincolor: #2C9984;
+    --secondary1: #f4bb59;
+    --secondary2: #E44258;
+    --bordersize: .5rem;
+    
+}
+
+body{
+     background-color: var(--backgroundcolor)
+}
+
+
+#container{
+    display:grid;
+    grid-template-columns: 30% 1fr;
+    grid-template-rows: auto auto 1fr 1fr ;
+    grid-template-areas: 
+    'hd hd'
+    'nv nv'
+    'sc mn'
+    'sc . ';
+    box-sizing: border-box; 
+    margin: 20px;
+}
+
+p{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1{
+   
+}
+
+h2{
+    text-align: center;
+    margin: auto;
+    padding: 1rem;
+    color: var(--backgroundcolor);
+}
+
+header{
+    grid-area: hd;
+    display:flex;
+    justify-content: center;
+    background-color:var(--maincolor);
+    margin:1rem;
+    border-radius: var(--bordersize);
+    color: var(--backgroundcolor);
+    font-size: 1.5  rem;
+}
+
+nav{    
+    grid-area: nv;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    border-radius: var(--bordersize);
+    background-color: var(--secondary2);
+    margin: 1rem;
+    padding: 10px;
+}
+
+nav a{
+    background-color: var(--secondary1);
+    text-decoration: none;
+    color:var(--secondary2);
+    padding: .5rem;
+    border-radius: var(--bordersize);
+}
+
+section{
+    grid-area: sc;
+    background-color:var(--maincolor);
+    margin:1rem;
+    border-radius: var(--bordersize);
+    padding: auto;
+    
+
+}
+
+#aktivitetbilder{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: auto;
+    flex-wrap: wrap;
+    
+}
+
+section img{
+    height: 9rem;
+    padding: 2rem;
+}
+
+main{
+    grid-area:mn;
+    color: var(--backgroundcolor);
+    background-color:var(--maincolor)  ;
+    margin:1rem;
+    border-radius: var(--bordersize);
+}
+
+
+
+main p{
+    width: 50%;
+    padding: 1rem;
+    margin: 0;
+}
